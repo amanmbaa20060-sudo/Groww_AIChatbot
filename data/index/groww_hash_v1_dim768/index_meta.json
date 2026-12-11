@@ -1,7 +1,7 @@
 {
   "phase": "1.5",
   "index_name": "groww_hash_v1_dim768",
-  "built_at_utc": "2026-12-10T20:02:23Z",
+  "built_at_utc": "2026-12-11T21:17:12Z",
   "embedding_model": "hash_v1_blake2b_salt=groww_rag_hash_v1_dim=768",
   "embedding_dim": 768,
   "rows": 1062,
@@ -11,7 +11,7 @@
   "meta_file": "meta.jsonl",
   "faiss_index_file": "index.faiss",
   "faiss_index_type": "IndexFlatIP",
-  "ingestion_batch_date_utc": "2026-12-10",
-  "ingestion_batch_id": "batch_2026-12-10_1796932934",
-  "orchestrated_at_utc": "2026-12-10T20:02:24Z"
+  "ingestion_batch_date_utc": "2026-12-11",
+  "ingestion_batch_id": "batch_2026-12-11_1797023822",
+  "orchestrated_at_utc": "2026-12-11T21:17:12Z"
 }
