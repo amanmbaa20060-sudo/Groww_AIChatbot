@@ -1,7 +1,7 @@
 {
-  "ingestion_batch_date_utc": "2026-12-12",
-  "ingestion_batch_id": "batch_2026-12-12_1797105557",
+  "ingestion_batch_date_utc": "2026-12-13",
+  "ingestion_batch_id": "batch_2026-12-13_1797189941",
   "index_name": "groww_hash_v1_dim768",
   "index_meta_path": "/home/runner/work/Groww_AIChatbot/Groww_AIChatbot/data/index/groww_hash_v1_dim768/index_meta.json",
-  "written_at_utc": "2026-12-12T19:59:28Z"
+  "written_at_utc": "2026-12-13T19:25:55Z"
 }
